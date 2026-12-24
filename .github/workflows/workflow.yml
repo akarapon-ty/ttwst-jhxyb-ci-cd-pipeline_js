@@ -12,7 +12,7 @@ jobs:
     container: node:20-alpine
     steps:
       - name: Check out
-        uses: action/checkout@v3
+        uses: actions/checkout@v4
       - name: Install dependencies
         run: |
            npm ci
